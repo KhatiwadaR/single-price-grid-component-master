@@ -1,0 +1,130 @@
+:root {
+    --teal-500: hsl(179, 62%, 43%);
+    --green-400: hsl(71, 73%, 54%);
+    --teal-100: hsl(204, 43%, 93%);
+    --gray-500: hsl(218, 22%, 67%);
+    --teal-100-transparent: hsla(204, 43%, 93%, 0.8);
+    --teal-500-transparent: hsla(179, 62%, 43%, 0.8);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Karla', sans-serif;
+    font-size: 16px;
+    background-color: var(--teal-100);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+main {
+    border-radius: 8px;
+    overflow: hidden;
+    color: white;
+    width: 100%;
+    max-width: 300px;
+}
+.box {
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+.box h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin:10px 0 20px;
+} 
+
+.intro {
+    background-color: white;
+}
+
+.intro h2 {
+    color: var(--teal-500);
+    
+}
+
+.intro .highlight {
+    color: var(--green-400);
+    font-weight: 700;
+}
+
+.intro p {
+    color: var(--gray-500);
+    line-height: 1.5;
+}
+
+.price {
+    background-color: var(--teal-500);
+}
+
+.price .price__p {
+    color: var(--teal-100-transparent);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price .price__p span {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+}
+
+.price button {
+    width: 100%;
+    background-color: var(--green-400);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.price p, .benefits ul {
+    color: var(--teal-100);
+}
+.benefits {
+    background-color: var(--teal-500-transparent);
+}
+
+.benefits ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-left: 0;
+    color: var(--teal-100);
+}
+
+@media (min-width: 600px) {
+    main {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+    }
+
+    .box {
+        padding: 40px;
+    }
+
+    .intro {
+        grid-column: span 2;
+    }
+}
